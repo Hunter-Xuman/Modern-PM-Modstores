@@ -142,6 +142,7 @@ An online repository of community made mods for Paper Mario Sticker Star, Color 
 - [Disable Run Button](https://gamebanana.com/mods/679605) by Darxoon
 - [SMB 1 Style Brick and ? Blocks](https://gamebanana.com/mods/679552) by HunterXuman
 - [Pyro Guy](https://gamebanana.com/mods/723715) by HunterXuman
+- [Busted Goombas](https://gamebanana.com/mods/747311) by Cosmos2
 </details>
 
 <details>

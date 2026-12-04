@@ -9,7 +9,7 @@
         "sheetURL": "https://github.com/Hunter-Xuman/Paper-Mario-3DS-Unistore/raw/main/PM4/Paper-Mario-3DS.t3x",
         "bg_index": 1,
         "bg_sheet": 0,
-        "revision": 19,
+        "revision": 20,
         "version": 3
     },
     "storeContent": [
@@ -2540,6 +2540,72 @@
                {
                   "type":"deleteFile",
                   "file":"sdmc:/PM3DS/pyro_guy.7z"
+               }
+            ]
+        },
+                {
+            "info": {
+                "title": "Busted Goombas",
+                "author": "Cosmic2",
+                "category": ["Graphics"],
+                "console": ["3DS"],
+                "description": "This mod changes the stats of Basic Goombas to be the highest found in generic enemies,\nspecifically 28 HP (Ice Bro), 20 Attack (Snow Spike), and 2 Defense (Ice Bro).\nI HIGHLY recommend only enabling this mod AFTER the tutorial Goomba fight, as I'm pretty sure it is literally impossible with this mod on, lmao",
+                "icon_index": 32,
+                "sheet_index": 0,
+                "last_updated": "2026-11-29 at 00:33",
+                "license": "CC BY-NC-ND 4.0",
+                "version": "v1",
+                "preinstallMessage": "Make sure you enable Game Patching in\nthe Luma Configuration Menu for this to work!"
+            },
+            "busted_goombas.zip (USA)": [
+                {
+                    "type": "downloadFile",
+                    "file": "https://gamebanana.com/dl/1909279",
+                    "output": "sdmc:/PM3DS/busted_goombas.zip"
+                },
+                {
+                  "type":"extractFile",
+                  "file":"sdmc:/PM3DS/busted_goombas.zip",
+                  "input":"romfs/",
+                  "output":"sdmc:/luma/titles/00040000000A5E00/romfs/"
+               },
+               {
+                  "type":"deleteFile",
+                  "file":"sdmc:/PM3DS/busted_goombas.zip"
+               }
+            ],
+            "busted_goombas.zip (EUR)": [
+                {
+                    "type": "downloadFile",
+                    "file": "https://gamebanana.com/dl/1909279",
+                    "output": "sdmc:/PM3DS/busted_goombas.zip"
+                },
+                {
+                  "type":"extractFile",
+                  "file":"sdmc:/PM3DS/busted_goombas.zip",
+                  "input":"romfs/",
+                  "output":"sdmc:/luma/titles/00040000000A5F00/romfs/"
+               },
+               {
+                  "type":"deleteFile",
+                  "file":"sdmc:/PM3DS/busted_goombas.zip"
+               }
+            ],
+            "busted_goombas.zip(JPN)": [
+                {
+                    "type": "downloadFile",
+                    "file": "https://gamebanana.com/dl/1909279",
+                    "output": "sdmc:/PM3DS/busted_goombas.zip"
+                },
+                {
+                  "type":"extractFile",
+                  "file":"sdmc:/PM3DS/busted_goombas.zip",
+                  "input":"romfs/",
+                  "output":"sdmc:/luma/titles/00040000000A5D00/romfs/"
+               },
+               {
+                  "type":"deleteFile",
+                  "file":"sdmc:/PM3DS/busted_goombas.zip"
                }
             ]
         }
