@@ -10,7 +10,7 @@
       "version": "1.0.1",
       "url": "https://gamebanana.com/mods/699472",
       "asset": "ttyd_ng_v101_b215d.zip",
-      "target": "sdmc:/kaihen/test",
+      "target": "sdmc:/kaihen/ttyd_ng_v101_b215d.zip",
       "sha256": "98c308819a7f9a1927131492b28a864d4d87a6ab9af0bb344d59ced30c46ca84",
       "published": 1796272485,
       "release_tag": "1.0.0-v4.8",
