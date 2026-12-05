@@ -13,9 +13,9 @@
       "target": "sdmc:/kaihen",
       "sha256": "3d213955443bad16e74c45b9f686da02f36cda02f54ae5b0c9f53376a787fe1d",
       "published": 1796272485,
-      "release_tag": "1.0.1",
+      "release_tag": "1.0.0-v4.8",
       "download_url": "https://gamebanana.com/dl/1775587",
-      "size": 4157693
+      "size": 4149248
     }
   ]
 }
