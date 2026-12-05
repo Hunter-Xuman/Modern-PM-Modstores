@@ -3,19 +3,20 @@
   "count": 1,
   "packages": [
     {
-      "name": "[TTYD]NewGamePlus",
-      "title": "[TTYD] New Game Plus",
+      "name": "[TTYD]HalloweenVivian",
+      "title": "[TTYD] Halloween Vivian",
       "author": "Sergoo",
       "description": "TTYD - New Game+ (a.k.a. NG+) provides a new twist for replay playthroughs.",
       "version": "1.0.1",
-      "url": "https://gamebanana.com/mods/699472",
-      "asset": "ttyd_ng_v101_b215d.zip",
-      "target": "sdmc:/kaihen",
-      "sha256": "3d213955443bad16e74c45b9f686da02f36cda02f54ae5b0c9f53376a787fe1d",
+      "url": "https://gamebanana.com/mods/552669",
+      "asset": "halloween_vivian_complete.zip",
+      "input": "romfs/",
+      "target": "sdmc:/kaihen/contents/0100ECD018EBE000/romfs",
+      "sha256": "0fa3bdd8de6e272e6e34e8f0823cae317f8c331c1db4d00b0cf9627a0bcb2d5c",
       "published": 1796272485,
-      "release_tag": "1.0.0-v4.8",
-      "download_url": "https://gamebanana.com/dl/1775587",
-      "size": 4149248
+      "release_tag": "1.0.0",
+      "download_url": "https://gamebanana.com/dl/1312180",
+      "size": 19998003
     }
   ]
 }
