@@ -185,6 +185,25 @@
             "version": "1.0",
             "filesize": 474813,
             "details": "This is the npc Card not the one on the map.\nFiles Edited:\n- DHEI.Default.bfres.lz"
+        },
+        {
+            "updated": "Oct 12th 2026",
+            "appCreated": "May 15th 2026",
+            "app_dls": 0,
+            "screens": 3,
+            "md5": "",
+            "category": "game",
+            "name": "TTYDBattleThemes(USA)",
+            "license": "CC-4.0-BY-ND-NC",
+            "title": "TTYD Battle Themes (USA)",
+            "url": "https://gamebanana.com/sounds/89322",
+            "description": "Battle theme from Paper Mario: The Thousand-Year Door (Nintendo Switch Remake) ported into Paper Mario: Color Splash.",
+            "author": "GamerGio",
+            "changelog": "n/a",
+            "extracted": 225558098,
+            "version": "2.0",
+            "filesize": 198119424,
+            "details": "This mod replaces:\nNormal Battle Theme + Low HP Variant\nParallel World Battle Theme + Low HP\nSMB3 (Retro) Battle Theme  + Low HP\nMini-Boss Battle Theme + Low HP\nWin Jingle (Normal, Parallel, Retro)\nGame Over Jingle"
         }
     ]
 }

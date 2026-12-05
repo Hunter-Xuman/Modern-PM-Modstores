@@ -1,0 +1,30 @@
+{
+    "name": "PM62R",
+    "packages": [
+        {
+            "updated": "08/05/2026",
+            "appCreated": "08/01/2026",
+            "app_dls": 0,
+            "screens": 5,
+            "category": "game",
+            "name": "[TTYD]NewGamePlus",
+            "license": "CC-4.0-BY-ND-NC",
+            "title": "[TTYD] New Game Plus",
+            "url": "https://gamebanana.com/mods/699472",
+            "description": "TTYD - New Game+ (a.k.a. NG+) provides a new twist for replay playthroughs.",
+            "author": "Sergoo",
+            "changelog": "n/a",
+            "extracted": 4963570,
+            "version": "1.0.1",
+            "filesize": 4149248,
+            "details": "TTYD - New Game+ (a.k.a. NG+) provides a new twist for replay playthroughs:\nMario starts with an expanded overworld moveset and all partners, but all enemies have increased Attack and HP!\nGive late-game options a new life or run through the game with your default toolkit for an increased challenge!"
+        },
+        {
+            "name": "PMTOK Refolded",
+            "file": "PMTOKRefolded.zip",
+            "direct_url": "https://github.com/Hunter-Xuman/Modern-PM-Modstores/releases/download/TOK-Refolded",
+             "path": "sdmc:/kaihen/",
+            "UpdateDateTime": "23/11/2026 19:00"
+        }
+    ]
+}

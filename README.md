@@ -153,6 +153,8 @@ An online repository of community made mods for Paper Mario Sticker Star, Color 
 - [Ooooo Over Huey](https://gamebanana.com/mods/611969) by Piggreen346
 - [Paint Hammer Color Pack](https://gamebanana.com/mods/644052) by HunterXuman
 - [The Shy Bandit Cyan NPC Card](https://gamebanana.com/mods/513879) by Piggreen346
+- [Color Splash Reshuffled](https://github.com/L5050/Color-Splash-Reshuffled) by L5050 *CEMU ONLY - NOT INCLUDED IN STORE*
+- [TTYD Battle Themes](https://gamebanana.com/sounds/89322) by GamerGio
 </details>
 
 <details>
@@ -182,12 +184,14 @@ An online repository of community made mods for Paper Mario Sticker Star, Color 
 - [Playable Doopliss](https://gamebanana.com/mods/613195) by Pedro_Jose *Sphaira Only*
 - [Encore](https://gamebanana.com/games/19143) by Tristify *Sphaira Only*
 - [Beta Style Mario](https://gamebanana.com/mods/674290) by JacktheHack101
+- [TTYD: New Game+ Patch](https://gamebanana.com/mods/699472) by Sergoo
 </details>
 
 # Helpful Resources
 
 For additional help and resources for making and using mods, visit the [Paper Mario Technical Knowledge Base](https://papermariotkb.wiki.gg/wiki/Paper_Mario_Technical_Knowledge_Base) for general game and modding information.
 For community support, join the [Modern PM Modding Discord Server](https://discord.gg/9EzRrfVfPg).
+For other Paper Mario game mods, visit [Star Haven](https://starhaven.dev/)
 
 # Credits and Donations
 [HunterXuman](https://ko-fi.com/hunterxuman) - Project Lead Dev<br>

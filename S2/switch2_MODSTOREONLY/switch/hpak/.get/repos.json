@@ -1,0 +1,9 @@
+{
+	"repos": [		
+		{	"name": "S2 PM62R Mods",
+			"url": "https://raw.githubusercontent.com/Hunter-Xuman/Modern-PM-Modstores/refs/heads/main/S2/PM62R",
+			"enabled": true,
+			"type": "get"
+		}
+	]
+}
