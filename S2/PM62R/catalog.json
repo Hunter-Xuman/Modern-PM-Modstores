@@ -13,7 +13,6 @@
       "version": "1.0.1",
       "url": "https://gamebanana.com/mods/552669",
       "asset": "halloween_vivian_complete.zip",
-      "input":"romfs/",
       "target": "sdmc:/kaihen/contents/0100ECD018EBE000",
       "marker": "sdmc:/kaihen/contents/0100ECD018EBE000/romfs",
       "sha256": "0fa3bdd8de6e272e6e34e8f0823cae317f8c331c1db4d00b0cf9627a0bcb2d5c",
